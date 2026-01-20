@@ -5,7 +5,7 @@ function App() {
   const [text, setText] = useState("white")
   return (
     <div>
-      Samarth
+      Samarth123
       <div className='h-screen w-full flex justify-center' style={{backgroundColor:color}}>
         <h1 className='text-white font-bold top-16 absolute text-3xl font-sans tracking-wide uppercase' style={{color:text}}>background color changer</h1>
       <div className='absolute w-1/2 bottom-8 rounded-2xl px-8 py-4 bg-neutral-600 text-white flex justify-center gap-12'>
